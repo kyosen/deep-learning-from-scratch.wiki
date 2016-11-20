@@ -2,11 +2,11 @@
 
 ### テキスト
 
-* 『ゼロから作る Deep Learning』: https://www.oreilly.co.jp/books/9784873117584/
+* 『ゼロから作る Deep Learning』 ([O'Reilly Japan](https://www.oreilly.co.jp/books/9784873117584/))
 
 ### 参考資料
 
-* サポートページ: https://github.com/oreilly-japan/deep-learning-from-scratch
+* サポートページ ([GitHub](https://github.com/oreilly-japan/deep-learning-from-scratch))
 
 ### 勉強会メモ
 
